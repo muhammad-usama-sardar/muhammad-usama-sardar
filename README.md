@@ -26,8 +26,8 @@
 
 | Time period | Role |
 |:---:|:---:|
-| March 2025 - Present | (Co-)chair of the [Trusted Research Environment (TRE) Open Suite](https://www.ga4gh.org/what-we-do/ga4gh-implementation-forum/gif-projects/tre-open-suite/) in the [Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/) |
-| October 2021 - Present | Research Associate at TU Dresden in ["Foundations of Perspicuous Software Systems" (CPEC)](https://www.perspicuous-computing.science/) |
+| March 2025 - Present | (Co-)chair of the [Trusted Research Environment (TRE) Open Suite](https://www.ga4gh.org/gif_project/tre-open-suite/) in the [Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/) |
+| October 2021 - Present | Research Associate at [TU Dresden](https://tu-dresden.de/) in ["Foundations of Perspicuous Software Systems" (CPEC)](https://www.perspicuous-computing.science/) |
 | October 2017 - September 2021 | DAAD Scholar at TU Dresden |
 
 ## Research Interests
